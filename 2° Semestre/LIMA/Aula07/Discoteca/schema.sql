@@ -1,4 +1,5 @@
 -- Criar o banco de dados
+DROP DATABASE IF EXISTS db_discoteca;
 CREATE DATABASE IF NOT EXISTS db_discoteca;
 USE db_discoteca;
 
@@ -8,7 +9,7 @@ CREATE TABLE IF NOT EXISTS discos (
     album VARCHAR(100) NOT NULL,
     artista VARCHAR(100) NOT NULL,
     genero VARCHAR(50) NOT NULL,
-    imagem_url VARCHAR(100) NOT NULL,
+    imagem_url VARCHAR(255) NOT NULL,
     preco DECIMAL(10, 2) NOT NULL,
     created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
 );
