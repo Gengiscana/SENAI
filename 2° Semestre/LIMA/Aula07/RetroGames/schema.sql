@@ -6,7 +6,7 @@ CREATE TABLE IF NOT EXISTS jogos (
     id INT AUTO_INCREMENT PRIMARY KEY,
     titulo VARCHAR(100) NOT NULL,
     plataforma VARCHAR(100) NOT NULL,
-    desenvolvedora VARCHAR(100) NOT NULL,
+    desenvolvedora VARCHAR(255) NOT NULL,
     imagem_url VARCHAR(100) NOT NULL,
     preco DECIMAL(10, 2) NOT NULL,
     data_cadastro TIMESTAMP DEFAULT CURRENT_TIMESTAMP

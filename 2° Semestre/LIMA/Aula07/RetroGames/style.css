@@ -39,6 +39,7 @@ header h1 {
 
 header p {
     color: #00d9ff;
+    font-weight: bolder;
 }
 
 .container {
@@ -185,4 +186,42 @@ button.cancelar {
 
 button.cancelar:hover {
     background: #a30b00;
+}
+
+.capa img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.acoes-card {
+    display: flex;
+    gap: 8px;
+    margin-top: 14px;
+}
+
+.acoes-card button {
+    flex: 1;
+    padding: 8px 10px;
+    font-size: 13px;
+}
+
+button.btn-editar {
+    background: #00788d;
+    transition: transform 0.2s ease;
+}
+
+button.btn-excluir {
+    background: #ff1900;
+    transition: transform 0.2s ease;
+}
+
+button.btn-editar:hover {
+    background: #00ccff;
+    transform: scale(1.05);
+}
+
+button.btn-excluir:hover {
+    transform: scale(1.05);
 }

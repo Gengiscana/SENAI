@@ -37,7 +37,7 @@ const novoJogo = (req, res) => {
         const valores = [titulo, plataforma, desenvolvedora, imagem, preco]
 
         db.query(sql, valores, (erro, resultado) => {
-            if (erro) { 
+            if (erro) {
                 return res.status(500).send("Erro ao inserir jogo")
             }
             res.send("Jogo cadastrado com sucesso")
@@ -45,6 +45,38 @@ const novoJogo = (req, res) => {
     } else {
         res.status(400).send("Erro: Preencha todos os campos")
     }
+}
+
+//Astualizar jogo
+const atualizarJogo = (req, res) => {
+    const { id } = req.params
+    const { titulo, plataforma, desenvolvedora, imagem, preco } = req.body
+
+    if (titulo && plataforma && desenvolvedora && imagem && preco) {
+        const sql = "UPDATE jogos SET titulo = ?, plataforma = ?, desenvolvedora = ?, imagem_url = ?, preco = ? WHERE id = ?"
+        const valores = [titulo, plataforma, desenvolvedora, imagem, preco, id]
+
+        db.query(sql, valores, (erro, resultado) => {
+            if (erro) {
+                return res.status(500).send("Erro ao atualizar jogo")
+            }
+            res.send("Jogo atualizado com sucesso")
+        })
+    } else {
+        res.status(400).send("Erro: Preencha todos os campos")
+    }
+}
+
+//Deletar jogo
+const deletarJogo = (req, res) => {
+    const { id } = req.params
+
+    db.query("DELETE FROM jogos WHERE id = ?", [id], (erro) => {
+        if (erro) {
+            return res.status(500).send("Erro ao excluir jogo")
+        }
+        res.send("Jogo excluído com sucesso")
+    })
 }
 
 //Middlewares
@@ -59,7 +91,9 @@ const porta = 3000
 //Rotas
 app.get("/listar", mostrarJogos)
 app.post("/cadastrar", novoJogo)
+app.put("/atualizar/:id", atualizarJogo)
+app.delete("/deletar/:id", deletarJogo)
 
-app.listen(porta,() => {
+app.listen(porta, () => {
     console.log(`Servidor rodando >:3 porta ${porta}`)
 })

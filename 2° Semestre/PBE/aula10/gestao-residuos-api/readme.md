@@ -192,3 +192,21 @@ EOF
 npm pkg set scripts.start="node server.js" >/dev/null
 echo "Pronto! Edite o .env com sua senha do MySQL e rode: npm start"
 ```
+
+
+## Testes
+Para testar o código do script.sql no MySQL Workbench ou pelo Shell.
+
+Inicie o servidor pelo terminal com o comando:
+```
+node server.js
+```
+
+E em seguida siga estes passos para fazer os testes:
+(Os testes serão feitos pela extensão do VsCode Thunder Client)
+### Usuários
+<details>
+<summary>Listar</summary>
+Ao usar a rota GET para listar teremos o seguinte resultado:
+![listar](docs/listarUsuarios.png)
+</details>
