@@ -250,3 +250,9 @@ Ao fazer login em um usuário isso é mostrado:
 ![login](docs/loginUsuario.png)
 (O usuário da Ana Souza foi recriado para fazer esse teste)
 </details>
+
+## DER
+![der](docs/DER.png)
+
+## MER
+![mer](docs/MER.png)

@@ -287,3 +287,9 @@ Ao deletar uma ocorrencia isso será mostrado:
 ![resultado](docs/deletarOcorr2.png)
 Aqui foi deletado a ocorrencia criada anteriormente
 </details>
+
+## DER
+![der](docs/der.png)
+
+## MER
+![mer](docs/mer.png)

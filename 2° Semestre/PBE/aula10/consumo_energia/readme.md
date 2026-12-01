@@ -134,3 +134,9 @@ Por configuração o banco não deixa excluir um usuário que tem consumos conec
 Ao atualizar um usuário isso será mostrado:
 ![atualizar](docs/atualizarUsuario.png)
 </details>
+
+## DER
+![der](docs/der.png)
+
+## MER
+![mer](docs/mer.png)
