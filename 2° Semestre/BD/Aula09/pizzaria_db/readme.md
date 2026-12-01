@@ -4,12 +4,12 @@ Repositório com os scripts SQL da disciplina de Banco de Dados utilizando o SGB
 
 ## Estrutura dos arquivos
 
-- `script_4.sql`: criação do banco `Pizzaria`, tabelas (`Clientes`, `Pizzas`, `Telefones`, `Pedidos`, `Itens_Pedido`), chaves estrangeiras e carga inicial de registros.
-- `queries_2.sql`: consultas de verificação e agregação (`COUNT`, `SUM`, `JOIN`, `DESCRIBE`).
-- `index_2.sql`: testes de busca por nome e criação de índice (`CREATE INDEX`) na tabela de clientes, com observações de desempenho.
-- `functions_2.sql`: criação e evolução da função `moeda()` para formatação de valores monetários.
-- `procedures_2.sql`: registro de pedidos, criação do procedimento `atulizaValorPedido`, procedimento `pedidoDeUmItem` e gatilho `trg_atualiza_valor_pedido`.
-- `views_2.sql`: consulta de pedidos com clientes e criação da view `vw_pedidos1`.
+- `script.sql`: criação do banco `Pizzaria`, tabelas (`Clientes`, `Pizzas`, `Telefones`, `Pedidos`, `Itens_Pedido`), chaves estrangeiras e carga inicial de registros.
+- `queries.sql`: consultas de verificação e agregação (`COUNT`, `SUM`, `JOIN`, `DESCRIBE`).
+- `index.sql`: testes de busca por nome e criação de índice (`CREATE INDEX`) na tabela de clientes, com observações de desempenho.
+- `function.sql`: criação e evolução da função `moeda()` para formatação de valores monetários.
+- `procedures.sql`: registro de pedidos, criação do procedimento `atulizaValorPedido`, procedimento `pedidoDeUmItem` e gatilho `trg_atualiza_valor_pedido`.
+- `views.sql`: consulta de pedidos com clientes e criação da view `vw_pedidos1`.
 
 ## Como executar
 
@@ -20,5 +20,5 @@ Repositório com os scripts SQL da disciplina de Banco de Dados utilizando o SGB
    ```
 3. Execute o script base para criar e popular o banco e, em seguida, rode os demais scripts conforme o tópico estudado:
    ```sql
-   SOURCE script_4.sql;
+   SOURCE script.sql;
    ```
