@@ -210,3 +210,67 @@ E em seguida siga estes passos para fazer os testes:
 Ao usar a rota GET para listar teremos o seguinte resultado:
 ![listar](docs/listarUsuarios.png)
 </details>
+<details>
+<summary>Buscar</summary>
+Ao usar a rota GET para buscar teremos o seguinte resultado:
+![buscar](docs/buscarUsuarios.png)
+</details>
+<details>
+<summary>Criar</summary>
+<details>
+<summary>Erro</summary>
+Ao tentar criar um usuario e houver erro ou falta de informação isso será mostrado:
+![errocriar](docs/criarUsuarioErro.png)
+</details>
+<details>
+<summary>Sucesso</summary>
+Ao criar corretamente isso será mostrado:
+![criar](docs/criarUsuario.png)
+</details>
+</details>
+<details>
+<summary>Atualizar</summary>
+Ao atualizar um usuario isso será mostrado:
+![atualizar](docs/atualizarUsuario.png)
+</details>
+<details>
+<summary>Deletar</summary>
+Ao deletar um usuário, o resultado será este:
+![deletar](docs/deletarUsuario1.png)
+![resultado](docs/deletarUsuario2.png)
+Aqui deletamos o usuário criado anteriormente
+</details>
+<details>
+<summary>Login</summary>
+Ao fazer a função de login isso será mostrado:
+![login](docs/loginUsuario.png)
+</details>
+
+### Ocorrencias
+<details>
+<summary>Listar</summary>
+Ao listar as ocorrencias isso será mostrado:
+![listar](docs/listarOcorr.png)
+</details>
+<details>
+<summary>Buscar</summary>
+Ao buscar uma ocorrencia isso será mostrado:
+![buscar](docs/buscarOcorr.png)
+</details>
+<details>
+<summary>Criar</summary>
+Ao criar uma ocorrencia isso será mostrado:
+![criar](docs/criarOcorr.png)
+</details>
+<details>
+<summary>Atualizar</summary>
+Ao atualizar uma ocorrencia isso será mostrado:
+![atualizar](docs/atualizarOcorr.png)
+</details>
+<details>
+<summary>Deletar</summary>
+Ao deletar uma ocorrencia isso será mostrado:
+![deletar](docs/deletarOcorr1.png)
+![resultado](docs/deletarOcorr2.png)
+Aqui foi deletado a ocorrencia criada anteriormente
+</details>
