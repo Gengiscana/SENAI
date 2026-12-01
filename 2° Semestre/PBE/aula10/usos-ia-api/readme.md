@@ -199,3 +199,54 @@ EOF
 npm pkg set scripts.start="node server.js" >/dev/null
 echo "Pronto! Edite o .env com sua senha do MySQL e rode: npm start"
 ```
+
+## Testes das rotas
+### Usuarios
+<details>
+<summary>Listar</summary>
+
+Ao listar os usuários isso será mostrado:
+![listar](docs/listarUsuarios.png)
+</details>
+<details>
+<summary>Buscar</summary>
+
+Ao buscar um usuário isso será mostrado:
+![buscar](docs/buscarUsuarios.png)
+</details>
+<details>
+<summary>Criar</summary>
+
+Ao criar um usuário isso será mostrado:
+![criar](docs/criarUsuario.png)
+</details>
+<details>
+<summary>Atualizar</summary>
+
+Ao atualizar um usuário isso será mostrado:
+![atualizar](docs/atualizarUsuario.png)
+</details>
+<details>
+<summary>Excluir</summary>
+
+<details>
+<summary>Erro</summary>
+
+Ao tentar excluir um usuário com registros isso é mostrado:
+![erroDelete](docs/erroExcluirUsuario.png)
+</details>
+
+<details>
+<summary>Sucesso</summary>
+
+Isso é o que aparece quando o usuário é excluido:
+![excluir](docs/excluirUsuario.png)
+</details>
+</details>
+<details>
+<summary>Login</summary>
+
+Ao fazer login em um usuário isso é mostrado:
+![login](docs/loginUsuario.png)
+(O usuário da Ana Souza foi recriado para fazer esse teste)
+</details>
