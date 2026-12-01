@@ -39,7 +39,7 @@ const atualizar = (req, res) => {
     con.query(sql, [usuarioId, cidade, tipoEvento, temperaturaMaxima, nivelImpacto, id], (err, results) => {
         if (err) {
             console.error(err)
-            res.status(500).json({ error: 'Erro ao cadastrar evento' })
+            res.status(500).json({ error: 'Erro ao atualizar evento' })
         } else if (results.affectedRows == 0) {
             res.status(404).json({ error: 'Evento não encontrado' })
         } else {
@@ -55,8 +55,29 @@ const deletar = (req, res) => {
         if (err) {
             console.error(err)
             res.status(500).json({ error: 'Erro ao deletar evento' })
+        } else if (results.affectedRows == 0) {
+            res.status(404).json({ error: 'Evento não encontrado' })
         } else {
-            res.json({ message: 'Evento deletado com sucesso', id})
+            res.json({ message: 'Evento deletado com sucesso', id })
+        }
+    })
+}
+
+const resumo = (req, res) => {
+    const sql = 'SELECT * FROM evento;'
+    con.query(sql, (err, results) => {
+        if (err) {
+            console.error(err)
+            res.status(500).json({ error: 'Erro ao gerar resumo de eventos' })
+        } else {
+            const total = results.length
+            const somaTemperaturas = results.reduce((acc, evento) => acc + Number(evento.temperaturaMaxima), 0)
+            const mediaTemperatura = total > 0 ? Number((somaTemperaturas / total).toFixed(2)) : 0
+            res.json({
+                totalEventos: total,
+                mediaTemperaturaMaxima: mediaTemperatura,
+                eventos: results
+            })
         }
     })
 }
@@ -65,5 +86,6 @@ module.exports = {
     cadastrar,
     listar,
     atualizar,
-    deletar
+    deletar,
+    resumo
 }

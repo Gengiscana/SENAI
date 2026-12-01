@@ -32,7 +32,56 @@ const listar = (req, res) => {
     })
 }
 
+const atualizar = (req, res) => {
+    const { id } = req.params
+    const { nome, email, senha } = req.body
+    const sql = 'UPDATE usuario SET nome = ?, email = ?, senha = password(?) WHERE id = ?'
+    con.query(sql, [nome, email, senha, id], (err, results) => {
+        if (err) {
+            console.error(err)
+            res.status(500).json({ error: 'Erro ao atualizar usuário' })
+        } else if (results.affectedRows == 0) {
+            res.status(404).json({ error: 'Usuário não encontrado' })
+        } else {
+            res.json({ message: 'Usuário atualizado com sucesso', user: { id, ...req.body } })
+        }
+    })
+}
+
+const deletar = (req, res) => {
+    const { id } = req.params
+    const sql = 'DELETE FROM usuario WHERE id = ?'
+    con.query(sql, [id], (err, results) => {
+        if (err) {
+            console.error(err)
+            res.status(500).json({ error: 'Erro ao deletar usuário' })
+        } else if (results.affectedRows == 0) {
+            res.status(404).json({ error: 'Usuário não encontrado' })
+        } else {
+            res.json({ message: 'Usuário deletado com sucesso', id })
+        }
+    })
+}
+
+const login = (req, res) => {
+    const { email, senha } = req.body
+    const sql = 'SELECT * FROM usuario WHERE email = ? AND senha = password(?)'
+    con.query(sql, [email, senha], (err, results) => {
+        if (err) {
+            console.error(err)
+            res.status(500).json({ error: 'Erro ao realizar login' })
+        } else if (results.length === 0) {
+            res.status(404).json({ error: 'Usuário não encontrado ou credenciais inválidas' })
+        } else {
+            res.json({ message: 'Login realizado com sucesso', user: results[0] })
+        }
+    })
+}
+
 module.exports = {
     cadastrar,
-    listar
+    listar,
+    atualizar,
+    deletar,
+    login
 }
